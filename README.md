@@ -1,4 +1,4 @@
-# Hi there, I'm Kateryna! / Привіт, я Катерина!
+# Hi there, I'm Kateryna!
 
 **Advanced Software Engineering Student @ 42 Vienna | MSc in Business Management**
 
@@ -8,7 +8,7 @@ Leveraging my Master’s in Business Management and experience with Agile method
 
 ---
 
-### 🛠️ Technical Expertise / Технічна експертиза:
+### 🛠️ Technical Expertise:
 * **Languages:** C, C++98, Python, TypeScript.
 * **System & Network:** TCP/IP Sockets, I/O Multiplexing (Epoll/Poll), Unix System Calls, Signals, Process Management.
 * **DevOps:** Docker, Docker Compose, NGINX, SSL/TLS, Virtualization.
@@ -16,7 +16,7 @@ Leveraging my Master’s in Business Management and experience with Agile method
 
 ---
 
-### 🏆 Public Projects / Публічні проєкти:
+### 🏆 Public Projects:
 
 #### 🚀 [ft_transcendence](https://github.com/catherine21550/ft_transcendence-fullstack-web-app)
 * **Workload**: 245H | **Skills**: Rigor, Web, Group & interpersonal
@@ -56,7 +56,7 @@ Leveraging my Master’s in Business Management and experience with Agile method
 
 ---
 
-### 📊 Academic Milestones / Академічні досягнення:
+### 📊 Academic Milestones:
 * **Common Core Progress:** 100% Completed March 12, 2026..
 * **Current Status:** 42 Advanced Part.
 * **Curriculum Started:** April 02, 2024.
