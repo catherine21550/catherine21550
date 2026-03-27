@@ -9,7 +9,7 @@ Leveraging my Master’s in Business Management and experience with Agile method
 ---
 
 ### 🛠️ Technical Expertise:
-* **Languages:** C, C++98, Python, TypeScript.
+* **Languages:** C, C++, TypeScript.
 * **System & Network:** TCP/IP Sockets, I/O Multiplexing (Epoll/Poll), Unix System Calls, Signals, Process Management.
 * **DevOps:** Docker, Docker Compose, NGINX, SSL/TLS, Virtualization.
 * **Algorithms:** Data structures, sorting algorithms, asynchronous event management.
