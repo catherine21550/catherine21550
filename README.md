@@ -1,6 +1,6 @@
 # Hi there, I'm Kateryna!
 
-**Advanced Software Engineering Student @ 42 Vienna | MSc in Business Management**
+**Advanced Software Engineering Student [@42Vienna](https://www.42vienna.com/en/) | MSc in Business Management**
 
 After completing the 42 Common Core , I specialize in building robust systems, ranging from low-level Unix kernels and network infrastructure to high-performance graphics engines and object-oriented architectures.
 
